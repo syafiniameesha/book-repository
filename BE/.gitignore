@@ -1,0 +1,7 @@
+# Build outputs
+/bin/
+/dist/
+
+# Local environment files
+.env
+config.toml
