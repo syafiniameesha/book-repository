@@ -4,6 +4,7 @@ import (
 	"bookrepository/config/mysql"
 	"bookrepository/entity"
 	"bookrepository/src/dto"
+	"bookrepository/src/tools"
 )
 
 type BookServiceImpl struct {
@@ -42,6 +43,7 @@ func (p *BookServiceImpl) CreateBook(name string, description string) dto.Respon
 	_db := mysql.GetDB()
 
 	book := entity.BookEntity{
+		Id: 	tools.NewUuid(),
 		Name:        name,
 		Description: description,
 	}
